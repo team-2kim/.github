@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520">
+<title>Team 2Kim — THE FIT</title>
+<rect width="1440" height="520" fill="#f7f6f2"/>
+<rect x="884" width="556" height="520" fill="#e7ded3"/>
+<g fill="#191916" font-family="Arial, sans-serif">
+<text x="68" y="71" font-size="21" font-weight="bold" letter-spacing="5">TEAM 2KIM</text>
+<text x="58" y="277" font-size="179" letter-spacing="-9" font-family="Georgia, 'Times New Roman', serif">THE FIT</text>
+<text x="72" y="344" font-size="32" font-style="italic" font-family="Georgia, serif">Find your fit. Define your style.</text>
+<path d="M70 412H810" stroke="#91867c"/>
+<text x="72" y="462" font-size="18" letter-spacing="4">AI VIRTUAL FITTING</text>
+<text x="810" y="462" text-anchor="end" font-size="18" letter-spacing="3">FIG. 01</text>
+</g>
+<g transform="translate(1162 0)">
+<g stroke="#ad9983" fill="none" stroke-dasharray="6 6">
+<circle cy="260" r="209"/><path d="M0 0V520M-252 154H252M-252 328H252M-118 20V500M118 20V500"/>
+</g>
+<g stroke="#392f26" stroke-width="2.5" stroke-linejoin="round">
+<g id="half">
+<path fill="#c7b39e" d="M-115 118Q-146 131-153 194L-187 414L-134 422L-91 244Z"/>
+<path fill="#faf7ef" d="M-46 88L-120 119Q-95 203-91 278L-119 445L-29 447Q-5 447 0 420V85Z"/>
+<path fill="#dfcfc0" d="M-40 70L-74 147L-43 155L-68 173L0 297Z"/>
+<path fill="#faf7ef" d="M-40 70L-4 78L0 297Z"/>
+<path fill="none" d="M-119 120Q-130 170-104 201M-62 215L-55 324M-99 337L-32 326L-30 342L-101 353ZM-184 398L-132 406"/>
+</g>
+<use href="#half" transform="scale(-1 1)"/>
+<path fill="#67594b" d="M-39 71Q0 57 39 71L0 265Z"/>
+<g fill="#392f26"><circle cy="309" r="5"/><circle cy="365" r="5"/></g>
+</g></g></svg>
